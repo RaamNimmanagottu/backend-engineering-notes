@@ -23,7 +23,6 @@ Passing raw dicts around makes code fragile. Give your data a shape.
 ~~~python
 from dataclasses import dataclass
 from datetime import date
-from decimal import Decimal
 
 @dataclass(frozen=True)
 class Invoice:
